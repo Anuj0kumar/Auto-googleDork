@@ -1,0 +1,4 @@
+site:testfire.net inurl:feedback
+site:example.com
+site:example.com inurl:about OR inurl:contact OR inurl:team
+site:example.com intitle:"index of"
