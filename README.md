@@ -20,7 +20,7 @@ This Python script reads search queries from `query.txt`, replaces a placeholder
 
 4.  **Run:**
     ```bash
-    python search_google.py
+    python search_google.py <domain>
     ```
 
 The script will open Chrome, run all searches in separate tabs, and wait for you to press **Enter** in the terminal to close the browser.
