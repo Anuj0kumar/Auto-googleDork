@@ -4,10 +4,15 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.common.keys import Keys
 from selenium.webdriver.chrome.service import Service
 from webdriver_manager.chrome import ChromeDriverManager
-
+import sys
 # The file contain search queries
 query_file = 'query.txt'
-DOMAIN = 'testfire.net'
+if len(sys.argv) < 2:
+    print("Usage: python script.py <domain>")
+    print("Example: python script.py testfire.net")
+    exit()
+
+DOMAIN = sys.argv[1] 
 
 try:
     with open(query_file, 'r') as f:   
@@ -59,4 +64,5 @@ finally:
     if 'driver' in locals():
         driver.quit()
     print("Browser closed.")
+
 
